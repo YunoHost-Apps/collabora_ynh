@@ -28,7 +28,7 @@ mscorefonts_desactivate() {
 
 dict_activate() {
     local lang="$1"
-    ynh_apt_install_dependencies_from_extra_repository --repo="deb https://www.collaboraoffice.com/repos/CollaboraOnline/CODE-deb ./" --package="collaboraoffice-dict-$lang" --key="https://collaboraoffice.com/downloads/gpg/collaboraonline-release-keyring.gpg"
+    ynh_apt_install_dependencies_from_extra_repository --repo="deb https://www.collaboraoffice.com/repos/CollaboraOnline/CODE-deb ./" --package="collaboraoffice-dict-$lang" --key="https://www.collaboraoffice.com/downloads/gpg/collaboraonline-release-keyring.gpg"
 
     ynh_print_info "Collabora's $lang dictionary installed"
 }
