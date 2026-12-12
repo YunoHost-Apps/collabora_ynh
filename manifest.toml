@@ -81,7 +81,7 @@ ram.runtime = "600M"
 
     [resources.apt.extras.collabora]
     repo = "deb https://www.collaboraoffice.com/repos/CollaboraOnline/CODE-deb ./"
-    key = "https://collaboraoffice.com/downloads/gpg/collaboraonline-release-keyring.gpg"
+    key = "https://www.collaboraoffice.com/downloads/gpg/collaboraonline-release-keyring.gpg"
     packages = [
         "coolwsd",
         "code-brand"
